@@ -14,3 +14,5 @@ Mulberry is powerful & tiny microcontroller board with Microchip PIC32MZ.
 
 ## Schedule
 Release planned in 2019-Q1. (The first sell will be started in Japan)
+
+(Updated on 10-31-2018)
