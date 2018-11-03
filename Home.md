@@ -13,6 +13,5 @@ Mulberry is powerful & tiny microcontroller board with Microchip PIC32MZ.
     1. By Microsoft VSCode with Rubic extension
 
 ## Schedule
-Release planned in 2019-Q1. (The first sell will be started in Japan)
-
-(Updated on 10-31-2018)
+* Promotion in [Maker Faire Taipei 2018](https://taipei.makerfaire.com/) (11-03-2018 - 11-04-2018 @ Booth E-03)
+* Release planned in 2019-Q1. (The first sell will be started in Japan)
